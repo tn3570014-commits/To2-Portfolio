@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[To 2 Lop 12A6] | Digital Portfolio</title>
+    <style>
+        /* CSS Cơ bản & Đặt lại */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Thanh điều hướng (Header) */
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #3498db;
+        }
+
+        /* Phần Hero (Giới thiệu) */
+        #hero {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        #hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        #hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Bố cục các Section chung */
+        section.container {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #2c3e50;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #3498db;
+            margin: 10px auto 0;
+        }
+
+        /* Dạng lưới cho Thành viên & Dự án (Grid) */
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Thẻ (Card) */
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+        }
+
+        .card:hover {<p>Thành viên - Lập trình & Phân tích số liệu.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title">Các Dự án & Bài tập</h2>
+        <div class="grid-layout">
+            <div class="card">
+                <h3>Phân tích Media Planning</h3>
+                <p>Bài tập cá nhân MPL201: Phân tích chiến lược truyền thông đa phương tiện của thương hiệu Dove năm 2025.</p>
+                <a href="#" class="btn">Xem chi tiết</a>
+            </div>
+            <div class="card">
+                <h3>Thuyết trình Văn học</h3>
+                <p>Bài thuyết trình đa phương tiện về tác phẩm Vợ Nhặt - Phân tích bối cảnh và nghệ thuật.</p>
+                <a href="#" class="btn">Xem chi tiết</a>
+            </div>
+            <div class="card">
+                <h3>Dự án Khoa học</h3>
+                <p>Báo cáo thực hành môn Vật lý: Ứng dụng của dòng điện xoay chiều trong đời sống.</p>
+                <a href="#" class="btn">Xem chi tiết</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Bản quyền thuộc về Tổ 2 - Lớp 12A6. Thiết kế cho mục đích giáo dục.</p>
+    </footer>
+
+</body>
+</html>transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        /* Avatar cho thành viên */
+        .avatar {
+            width: 120px;
+            height: 120px;
+            background-color: #ddd;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            background-image: url('https://via.placeholder.com/150'); /* Chèn link ảnh thật vào đây */
+            background-size: cover;
+            background-position: center;
+            border: 3px solid #3498db;
+        }
+
+        .card h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Nút xem chi tiết */
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+        }
+
+        /* Chân trang (Footer) */
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        /* Responsive cho điện thoại */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 15px;
+                padding: 0;
+            }
+            nav ul li {
+                margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>[Tổ 2 - Lớp 12A6]</h1>
+        <nav>
+            <ul>
+                <li><a href="#hero">Trang chủ</a></li>
+                <li><a href="#members">Thành viên</a></li>
+                <li><a href="#projects">Dự án</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h2>Chào mừng đến với Digital Portfolio</h2>
+        <p>Nơi lưu giữ những nỗ lực, sáng tạo và các bài tập thực hành xuất sắc nhất của Tổ 2 - Tập thể lớp 12A6 trong năm học này.</p>
+    </section>
+
+    <section id="members" class="container">
+        <h2 class="section-title">Thành viên Tổ 2</h2>
+        <div class="grid-layout">
+            <div class="card">
+                <div class="avatar"></div>
+                <h3>Nguyễn Văn A</h3>
+                <p>Tổ trưởng - Phụ trách nội dung & Lên ý tưởng.</p>
+            </div>
+            <div class="card">
+                <div class="avatar"></div>
+                <h3>Trần Thị B</h3>
+                <p>Thành viên - Thiết kế slide & Tìm kiếm tài liệu.</p>
+            </div>
+            <div class="card">
+                <div class="avatar"></div>
+                <h3>Lê Văn C</h3>
